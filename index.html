@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>number guess</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            font-family: sans-serif;
+            background-color: #f4f4f4f4;
+
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .form-group .btn, .form-group .form-control {
+            border-color: black;
+            padding: 10px;
+            outline: none;
+        }
+
+        .message1, .message2 {
+            display: block; 
+            margin-top: 5px;
+
+        }
+
+
+    </style>
+</head>
+<body>
+    
+
+    <div class="container">
+
+        <h3>Number Guess</h3>
+
+        <p>Guess a number between <span class="minnumber">00</span> to <span class="maxnumber">00</span></p>
+
+        <form action="" class="gameform" id="gameform">
+
+            <div class="form-group">
+                <input type="number" name="guessnumber" id="guessnumber" class="form-control" placeholder="Enter your guess number ..." autocomplete="off" autofocus>
+                <input type="submit" id="btn" class="btn">
+            </div>
+
+        </form>
+
+        <span class="message1"></span>
+        <span class="message2"></span>
+
+    </div>
+
+    <script src="numberGuss.js"></script>
+</body>
+</html>
